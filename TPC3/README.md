@@ -12,4 +12,4 @@
 Neste TPC criei um programa em Pyhton para jogar o jogo "Corrida para o 100".
 
 ## Ficheiro do TPC
-[TPC3.py](https://github.com/user-attachments/files/33486542/TPC3.py)
+[TPC3.py](https://github.com/user-attachments/files/35692850/TPC3.py)
