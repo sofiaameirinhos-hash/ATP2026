@@ -12,5 +12,6 @@
 Neste TPC criei uma aplicação em Pyhton para a manipulação de listas de números inteiros. 
 
 ## Ficheiro do TPC
-[TPC4.py](https://github.com/user-attachments/files/33782830/TPC4.py)
+[TPC4.py](https://github.com/user-attachments/files/36070476/TPC4.py)
+
 
